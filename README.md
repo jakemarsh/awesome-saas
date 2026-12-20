@@ -119,6 +119,7 @@
 ## Growth, Marketing & Sales
 
 - [HubSpot](https://www.hubspot.com/) – CRM and marketing automation for SaaS companies.
+- [Locatewell for Wix](https://addons.greatwork.company/wix/store-locator) - A Wix store locator where visitors type an address and see the nearest locations first, with hours, phone and directions.
 - [Mailchimp](https://mailchimp.com/) – Email marketing platform for onboarding and retention.
 - [ConvertKit](https://convertkit.com/) – Creator-focused email marketing ideal for SaaS landing pages.
 - [Ahrefs](https://ahrefs.com/) – SEO suite for organic growth strategy.
