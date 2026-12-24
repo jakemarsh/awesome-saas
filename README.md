@@ -125,6 +125,7 @@
 - [Buffer](https://buffer.com/) – Social media scheduling for brand awareness.
 - [Fathom Analytics](https://usefathom.com/) – Privacy-first analytics ideal for SaaS businesses operating in regulated markets.
 - [Beton Inspector](https://github.com/getbeton/inspector) – Open-source revenue intelligence that connects PostHog product usage to your CRM and detects buying, expansion, and churn signals. Self-hostable (AGPLv3).
+- [Pressferry for Framer](https://addons.greatwork.company/framer-wp-migrate) - Bring WordPress posts, pages, images and SEO fields into Framer CMS, with a redirect for every old address.
 - [Speak AI](https://speakai.co) – Conversation intelligence platform for call scoring, sales coaching, transcription, and workflow automation.
 - [Revenue Scout](https://revenuescout.ai/) – Finds public posts from people asking for help a business can offer and sends selected leads to tools such as HubSpot or Google Sheets.
 
