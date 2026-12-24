@@ -101,6 +101,7 @@
 
 ## DevOps, CI/CD & Automation
 
+- [Foliowell for HighLevel](https://hl.greatwork.company/docgen/) - Upload your Word template, add merge fields, and every CRM workflow makes a finished PDF or DOCX for the contact.
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD automation for repositories and deployments.
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – End-to-end CI/CD pipelines with built-in DevOps tools.
 - [CircleCI](https://circleci.com/) – Cloud CI/CD platform for fast and flexible automation.
