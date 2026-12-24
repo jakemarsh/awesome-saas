@@ -97,6 +97,7 @@
 - [PostHog](https://posthog.com/) – Open-source product analytics, session replay, and feature flags.
 - [Google Analytics 4](https://marketingplatform.google.com/about/analytics/) – Web and app analytics for acquisition and engagement.
 - [Datadog](https://www.datadoghq.com/) – Observability platform for monitoring SaaS apps and infrastructure.
+- [Queryledger for Google Sheets](https://addons.greatwork.company/sheets-search-console) - Queryledger pulls Search Console performance data into Google Sheets and keeps a daily backup, so your history outlasts Google's 16 months.
 - [Sentry](https://sentry.io/) – Real-time error tracking and performance monitoring.
 
 ## DevOps, CI/CD & Automation
