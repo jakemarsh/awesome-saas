@@ -101,6 +101,7 @@
 
 ## DevOps, CI/CD & Automation
 
+- [Formshelf for Google Forms](https://addons.greatwork.company/forms-to-notion) - Send every Google Forms response to a Notion database: answers in the right properties, uploads linked, edits update the same page.
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD automation for repositories and deployments.
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – End-to-end CI/CD pipelines with built-in DevOps tools.
 - [CircleCI](https://circleci.com/) – Cloud CI/CD platform for fast and flexible automation.
