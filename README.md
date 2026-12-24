@@ -92,6 +92,7 @@
 
 ## Analytics, Metrics & Monitoring
 
+- [Listvane](https://listvane.com) - Scan your store for Merchant Center misrepresentation issues: free score, fix steps per platform, weekly monitoring.
 - [Mixpanel](https://mixpanel.com/) – Product analytics for user behavior, funnels, and cohorts.
 - [Amplitude](https://amplitude.com/) – Customer journey and product analytics platform.
 - [PostHog](https://posthog.com/) – Open-source product analytics, session replay, and feature flags.
