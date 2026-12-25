@@ -104,6 +104,7 @@
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD automation for repositories and deployments.
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – End-to-end CI/CD pipelines with built-in DevOps tools.
 - [CircleCI](https://circleci.com/) – Cloud CI/CD platform for fast and flexible automation.
+- [Okaypath for Wix](https://greatwork.company/apps/okaypath-for-wix) - Send each Wix Forms submission to the right approvers, collect approve or reject decisions with comments, and keep a full audit trail.
 - [Terraform](https://www.terraform.io/) – Infrastructure as code for provisioning cloud resources.
 - [Pulumi](https://www.pulumi.com/) – IaC platform with real programming languages.
 - [Argo CD](https://argo-cd.readthedocs.io/) – GitOps delivery tool for Kubernetes-based SaaS platforms.
