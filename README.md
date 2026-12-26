@@ -102,6 +102,7 @@
 
 ## DevOps, CI/CD & Automation
 
+- [Form Bugle for Google Forms](https://addons.greatwork.company/forms-chat-alerts) - Post each Google Forms response to Slack, Discord, Teams, Google Chat, Telegram or a webhook, and route it by the answers.
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD automation for repositories and deployments.
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – End-to-end CI/CD pipelines with built-in DevOps tools.
 - [CircleCI](https://circleci.com/) – Cloud CI/CD platform for fast and flexible automation.
