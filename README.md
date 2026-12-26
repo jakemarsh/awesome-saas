@@ -119,6 +119,7 @@
 
 ## Growth, Marketing & Sales
 
+- [Compilewell for Google Docs](https://addons.greatwork.company/docs-merge) - Compilewell merges up to 200 Google Docs into one, with headings, lists, tables and images intact.
 - [HubSpot](https://www.hubspot.com/) – CRM and marketing automation for SaaS companies.
 - [Mailchimp](https://mailchimp.com/) – Email marketing platform for onboarding and retention.
 - [ConvertKit](https://convertkit.com/) – Creator-focused email marketing ideal for SaaS landing pages.
